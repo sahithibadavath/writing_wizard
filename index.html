@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Writing Wizard — Submit Text</title>
+		<link rel="stylesheet" href="/static/style.css">
+	</head>
+	<body>
+		<div class="container">
+			<h1>Writing Wizard</h1>
+			<form method="post" action="/submit">
+				<label for="text">Enter a paragraph:</label>
+				<textarea id="text" name="text" rows="8" required placeholder="Type or paste your paragraph here..." autofocus></textarea>
+				<div class="actions">
+					<button type="submit">Submit</button>
+				</div>
+			</form>
+			<p class="note">Submissions will be analyzed for sentiment, word count, and keywords.</p>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Writing Wizard — Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Analysis Results</h1>
+      <div class="card">
+        <h2>Submission</h2>
+        <p class="text">{{ submission.text }}</p>
+        <ul>
+          <li><strong>Sentiment:</strong> {{ submission.sentiment }}</li>
+          <li><strong>Confidence:</strong> {{ '%.2f'|format(submission.confidence) if submission.confidence is not none else 'N/A' }}</li>
+          <li><strong>Word count:</strong> {{ submission.word_count }}</li>
+          <li><strong>Keywords:</strong> {{ submission.keywords }}</li>
+          <li><strong>Stored ID:</strong> {{ submission.id }}</li>
+        </ul>
+      </div>
+      <p><a href="/">Submit another</a></p>
+    </div>
+  </body>
+</html>
